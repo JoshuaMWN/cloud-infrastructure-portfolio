@@ -1,13 +1,15 @@
 [![AZ-305](https://img.shields.io/badge/Certification-AZ--305%20Expert-blue?style=for-the-badge)](https://learn.microsoft.com/api/credentials/share/en-us/JoshuaNeylan-1125/EB64157968252EA6?sharingId=33227CFBBD030D51)
 [![AZ-104](https://img.shields.io/badge/Certification-AZ--104%20Associate-blue?style=for-the-badge)](https://learn.microsoft.com/api/credentials/share/en-us/JoshuaNeylan-1125/4DC3AFA2C4F5F232?sharingId=33227CFBBD030D51)
-# cloud-infrastructure-portfolio
-Hands-on Azure and Windows Server infrastructure labs covering identity, networking, monitoring, backup and governance, with documented troubleshooting.
-## About Me
-I am an IT Systems Specialist, Microsoft Certified (AZ-305, AZ-104), building my skills in systems and infrastructure administration: identity and access management, Windows Server, networking, monitoring, backup and PowerShell automation. This portfolio documents hands-on Azure labs, including the faults I hit and how I diagnosed them.
+[![SC-300](https://img.shields.io/badge/Certification-SC--300%20Associate-blue?style=for-the-badge)](https://learn.microsoft.com/api/credentials/share/en-us/JoshuaNeylan-1125/2D357AD95C1EF5B9?sharingId=33227CFBBD030D51)  
 
-**Target Location:** Melbourne, VIC (Relocating December 2026)  
-**Looking For:** Systems Administrator / Cloud Administrator / Systems Engineer  
-**Core Tech Stack:** Azure Core Services (Compute, Networking, Storage, Governance), Entra ID, Azure Key Vault, Active Directory, PowerShell, Azure CLI, ARM Templates/IaC, Git/GitHub.  
+# cloud-infrastructure-portfolio
+Hands-on Azure and Windows Server infrastructure labs covering identity and access management, networking, monitoring, backup and governance, with documented troubleshooting.
+## About Me
+I am an IT Systems Specialist, Microsoft Certified (**AZ-305, AZ-104, SC-300**), specializing in cloud, identity, and systems administration across Azure, Microsoft 365, and hybrid Windows environments. This portfolio documents hands-on infrastructure and identity labs covering Entra ID authentication, RBAC, networking, monitoring, backup, and PowerShell automation including the faults I encountered and how I systematically isolated and resolved them.  
+
+**Location:** Melbourne, VIC (Available Immediately)  
+**Looking For:** Azure Administrator, M365 Systems Administrator, or Level 2/3 Cloud & Infrastructure Engineer roles  
+**Core Tech Stack:** Azure Core Services (Compute, Networking, Storage, Governance), Microsoft Entra ID (SSO, Conditional Access, RBAC), Active Directory, Microsoft 365 & Intune, Azure Key Vault, PowerShell, Azure CLI, ARM Templates/IaC, Git/GitHub.   
 
 ---
 ## Featured Highlights: Systems Administration Skills Matrix
@@ -34,8 +36,11 @@ A map of core infrastructure skills to the labs that best demonstrate them. Each
 5. [05 Hybrid Identity and Secrets](05-hybrid-identity-and-secrets)
 
 ---
-
 ## Certifications & Technical Milestones
+**Microsoft Certified: Identity and Access Administrator Associate (SC-300)**  
+Status: Active (Issued December 2026)  
+Verification: [View Microsoft Official Transcript](https://learn.microsoft.com/api/credentials/share/en-us/JoshuaNeylan-1125/2D357AD95C1EF5B9?sharingId=33227CFBBD030D51)  
+
 **Microsoft Certified: Azure Solutions Architect Expert (AZ-305)**  
 Status: Active (Issued October 2026)  
 Verification: [View Microsoft Official Transcript](https://learn.microsoft.com/api/credentials/share/en-us/JoshuaNeylan-1125/EB64157968252EA6?sharingId=33227CFBBD030D51)
